@@ -1,14 +1,8 @@
 {
   "schema_version": "shiftgraph.compare.v2",
-  "baseline_created_at": "2026-11-29T04:34:03.807Z",
+  "baseline_created_at": "2026-11-29T14:45:20.767Z",
   "drift_event_count": 0,
-  "new_operation_count": 1,
+  "new_operation_count": 0,
   "drift_events": [],
-  "new_operations": [
-    {
-      "operation": "GET search.maven.org /solrsearch/select",
-      "sample_count": 1,
-      "first_seen": "2026-11-29T14:44:43.447Z"
-    }
-  ]
+  "new_operations": []
 }
