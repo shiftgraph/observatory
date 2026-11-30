@@ -1,29 +1,15 @@
 {
   "schema_version": "shiftgraph.observatory.run.v1",
-  "started_at": "2026-11-30T05:02:24.419Z",
+  "started_at": "2026-11-30T17:44:31.776Z",
   "total": 176,
-  "ok": 174,
-  "failed": 2,
-  "body_captured": 171,
+  "ok": 176,
+  "failed": 0,
+  "body_captured": 173,
   "by_status": {
-    "200": 173,
-    "403": 1,
-    "ERR": 2
+    "200": 175,
+    "403": 1
   },
-  "failures": [
-    {
-      "id": "openmeteo-forecast",
-      "url": "https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&current_weather=true",
-      "status": null,
-      "note": "UND_ERR_CONNECT_TIMEOUT"
-    },
-    {
-      "id": "maven-search-guava",
-      "url": "https://search.maven.org/solrsearch/select?q=g:com.google.guava&rows=3&wt=json",
-      "status": null,
-      "note": "timeout"
-    }
-  ],
+  "failures": [],
   "shapeless": [
     {
       "id": "status-datadog",
@@ -41,6 +27,6 @@
       "reason": "too-large (1001kb)"
     }
   ],
-  "finished_at": "2026-11-30T05:04:10.165Z",
-  "capture": "data/observatory/capture-2026-11-30T05-04-09-870Z.ndjson.gz"
+  "finished_at": "2026-11-30T17:45:44.138Z",
+  "capture": "data/observatory/capture-2026-11-30T17-45-43-855Z.ndjson.gz"
 }
