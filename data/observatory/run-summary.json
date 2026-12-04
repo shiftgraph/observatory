@@ -1,6 +1,6 @@
 {
   "schema_version": "shiftgraph.observatory.run.v1",
-  "started_at": "2026-12-03T14:05:41.462Z",
+  "started_at": "2026-12-04T09:23:17.670Z",
   "total": 176,
   "ok": 176,
   "failed": 0,
@@ -24,9 +24,9 @@
     {
       "id": "packagist-laravel-framework",
       "url": "https://repo.packagist.org/p2/laravel/framework.json",
-      "reason": "too-large (1002kb)"
+      "reason": "too-large (1004kb)"
     }
   ],
-  "finished_at": "2026-12-03T14:07:02.617Z",
-  "capture": "data/observatory/capture-2026-12-03T14-07-02-336Z.ndjson.gz"
+  "finished_at": "2026-12-04T09:24:30.284Z",
+  "capture": "data/observatory/capture-2026-12-04T09-24-30-039Z.ndjson.gz"
 }
