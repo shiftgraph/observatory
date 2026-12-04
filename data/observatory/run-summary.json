@@ -1,15 +1,23 @@
 {
   "schema_version": "shiftgraph.observatory.run.v1",
-  "started_at": "2026-12-04T09:23:17.670Z",
+  "started_at": "2026-12-04T20:03:47.870Z",
   "total": 176,
-  "ok": 176,
-  "failed": 0,
-  "body_captured": 173,
+  "ok": 175,
+  "failed": 1,
+  "body_captured": 172,
   "by_status": {
-    "200": 175,
-    "403": 1
+    "200": 174,
+    "403": 1,
+    "503": 1
   },
-  "failures": [],
+  "failures": [
+    {
+      "id": "gbif-occurrence-search",
+      "url": "https://api.gbif.org/v1/occurrence/search?limit=2",
+      "status": 503,
+      "note": null
+    }
+  ],
   "shapeless": [
     {
       "id": "status-datadog",
@@ -27,6 +35,6 @@
       "reason": "too-large (1004kb)"
     }
   ],
-  "finished_at": "2026-12-04T09:24:30.284Z",
-  "capture": "data/observatory/capture-2026-12-04T09-24-30-039Z.ndjson.gz"
+  "finished_at": "2026-12-04T20:05:03.826Z",
+  "capture": "data/observatory/capture-2026-12-04T20-05-03-544Z.ndjson.gz"
 }
