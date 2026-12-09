@@ -1,15 +1,23 @@
 {
   "schema_version": "shiftgraph.observatory.run.v1",
-  "started_at": "2026-12-09T03:01:46.883Z",
+  "started_at": "2026-12-09T19:39:28.561Z",
   "total": 176,
-  "ok": 176,
-  "failed": 0,
-  "body_captured": 173,
+  "ok": 175,
+  "failed": 1,
+  "body_captured": 172,
   "by_status": {
-    "200": 175,
-    "403": 1
+    "200": 174,
+    "403": 1,
+    "ERR": 1
   },
-  "failures": [],
+  "failures": [
+    {
+      "id": "status-gitpod",
+      "url": "https://www.gitpodstatus.com/api/v2/summary.json",
+      "status": null,
+      "note": "EAI_AGAIN"
+    }
+  ],
   "shapeless": [
     {
       "id": "status-datadog",
@@ -27,6 +35,6 @@
       "reason": "too-large (1004kb)"
     }
   ],
-  "finished_at": "2026-12-09T03:03:07.937Z",
-  "capture": "data/observatory/capture-2026-12-09T03-03-07-690Z.ndjson.gz"
+  "finished_at": "2026-12-09T19:41:09.169Z",
+  "capture": "data/observatory/capture-2026-12-09T19-41-08-894Z.ndjson.gz"
 }
