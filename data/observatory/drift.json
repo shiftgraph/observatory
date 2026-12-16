@@ -1,47 +1,8 @@
 {
   "schema_version": "shiftgraph.compare.v2",
-  "baseline_created_at": "2026-12-14T23:53:31.934Z",
-  "drift_event_count": 2,
+  "baseline_created_at": "2026-12-15T17:36:21.516Z",
+  "drift_event_count": 0,
   "new_operation_count": 0,
-  "drift_events": [
-    {
-      "id": "tr_acb9d62ee92c9770",
-      "operation_id": "op_cd4554ee8d1f1243",
-      "operation": "GET huggingface.co /api/datasets/squad",
-      "transition_type": "dominant_response_shape_changed",
-      "first_seen": "2026-12-15T17:36:14.816Z",
-      "last_known_before": "2026-12-14T23:53:24.813Z",
-      "severity": "low",
-      "confidence": 0.5,
-      "confidence_label": "medium",
-      "causal_language": "associated",
-      "degraded_reasons": [
-        "no deployment data supplied"
-      ],
-      "evidence_ids": [
-        "ev_bc2ac594bb4c933d"
-      ],
-      "explanation": "Dominant response shape for GET huggingface.co /api/datasets/squad changed since baseline. Diff: added $.hashAlgorithm (string); added $.storageVersion (number)."
-    },
-    {
-      "id": "tr_d835a853d257ee98",
-      "operation_id": "op_5e5307274f69e87a",
-      "operation": "GET huggingface.co /api/models/bert-base-uncased",
-      "transition_type": "dominant_response_shape_changed",
-      "first_seen": "2026-12-15T17:36:04.291Z",
-      "last_known_before": "2026-12-14T23:53:16.869Z",
-      "severity": "low",
-      "confidence": 0.5,
-      "confidence_label": "medium",
-      "causal_language": "associated",
-      "degraded_reasons": [
-        "no deployment data supplied"
-      ],
-      "evidence_ids": [
-        "ev_ebe52d7bdd1fbb70"
-      ],
-      "explanation": "Dominant response shape for GET huggingface.co /api/models/bert-base-uncased changed since baseline. Diff: added $.hashAlgorithm (string); added $.storageVersion (number)."
-    }
-  ],
+  "drift_events": [],
   "new_operations": []
 }
