@@ -1,47 +1,15 @@
 {
   "schema_version": "shiftgraph.observatory.run.v1",
-  "started_at": "2026-12-17T12:03:35.423Z",
+  "started_at": "2026-12-17T21:37:23.725Z",
   "total": 176,
-  "ok": 171,
-  "failed": 5,
-  "body_captured": 168,
+  "ok": 176,
+  "failed": 0,
+  "body_captured": 173,
   "by_status": {
-    "200": 170,
-    "403": 1,
-    "ERR": 5
+    "200": 175,
+    "403": 1
   },
-  "failures": [
-    {
-      "id": "status-reddit",
-      "url": "https://www.redditstatus.com/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "status-twilio",
-      "url": "https://status.twilio.com/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "status-sendgrid",
-      "url": "https://status.sendgrid.com/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "status-jfrog",
-      "url": "https://status.jfrog.io/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "maven-search-guava",
-      "url": "https://search.maven.org/solrsearch/select?q=g:com.google.guava&rows=3&wt=json",
-      "status": null,
-      "note": "timeout"
-    }
-  ],
+  "failures": [],
   "shapeless": [
     {
       "id": "status-datadog",
@@ -59,6 +27,6 @@
       "reason": "too-large (1008kb)"
     }
   ],
-  "finished_at": "2026-12-17T12:07:49.819Z",
-  "capture": "data/observatory/capture-2026-12-17T12-07-49-590Z.ndjson.gz"
+  "finished_at": "2026-12-17T21:38:40.133Z",
+  "capture": "data/observatory/capture-2026-12-17T21-38-39-891Z.ndjson.gz"
 }

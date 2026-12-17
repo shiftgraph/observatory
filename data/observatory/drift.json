@@ -1,8 +1,34 @@
 {
   "schema_version": "shiftgraph.compare.v2",
-  "baseline_created_at": "2026-12-17T03:53:22.036Z",
-  "drift_event_count": 0,
-  "new_operation_count": 0,
-  "drift_events": [],
-  "new_operations": []
+  "baseline_created_at": "2026-12-17T12:07:50.727Z",
+  "drift_event_count": 1,
+  "new_operation_count": 1,
+  "drift_events": [
+    {
+      "id": "tr_7eb92b8c7604724b",
+      "operation_id": "op_33aa42de8323bc04",
+      "operation": "GET registry.npmjs.org /typescript/latest",
+      "transition_type": "dominant_response_shape_changed",
+      "first_seen": "2026-12-17T21:38:28.964Z",
+      "last_known_before": "2026-12-17T12:07:37.742Z",
+      "severity": "high",
+      "confidence": 0.7,
+      "confidence_label": "medium-high",
+      "causal_language": "associated",
+      "degraded_reasons": [
+        "no deployment data supplied"
+      ],
+      "evidence_ids": [
+        "ev_d4a2f063190503ac"
+      ],
+      "explanation": "Dominant response shape for GET registry.npmjs.org /typescript/latest changed since baseline. Diff: removed $.imports (object)."
+    }
+  ],
+  "new_operations": [
+    {
+      "operation": "GET search.maven.org /solrsearch/select",
+      "sample_count": 1,
+      "first_seen": "2026-12-17T21:38:02.377Z"
+    }
+  ]
 }
