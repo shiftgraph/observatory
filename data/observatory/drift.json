@@ -1,34 +1,28 @@
 {
   "schema_version": "shiftgraph.compare.v2",
-  "baseline_created_at": "2026-12-17T12:07:50.727Z",
+  "baseline_created_at": "2026-12-17T21:38:41.081Z",
   "drift_event_count": 1,
-  "new_operation_count": 1,
+  "new_operation_count": 0,
   "drift_events": [
     {
-      "id": "tr_7eb92b8c7604724b",
-      "operation_id": "op_33aa42de8323bc04",
-      "operation": "GET registry.npmjs.org /typescript/latest",
+      "id": "tr_039f52b59c58c700",
+      "operation_id": "op_5e5307274f69e87a",
+      "operation": "GET huggingface.co /api/models/bert-base-uncased",
       "transition_type": "dominant_response_shape_changed",
-      "first_seen": "2026-12-17T21:38:28.964Z",
-      "last_known_before": "2026-12-17T12:07:37.742Z",
-      "severity": "high",
-      "confidence": 0.7,
-      "confidence_label": "medium-high",
+      "first_seen": "2026-12-18T03:09:40.789Z",
+      "last_known_before": "2026-12-17T21:38:25.691Z",
+      "severity": "low",
+      "confidence": 0.5,
+      "confidence_label": "medium",
       "causal_language": "associated",
       "degraded_reasons": [
         "no deployment data supplied"
       ],
       "evidence_ids": [
-        "ev_d4a2f063190503ac"
+        "ev_ebe52d7bdd1fbb70"
       ],
-      "explanation": "Dominant response shape for GET registry.npmjs.org /typescript/latest changed since baseline. Diff: removed $.imports (object)."
+      "explanation": "Dominant response shape for GET huggingface.co /api/models/bert-base-uncased changed since baseline. Diff: added $.safetensors.totalFileSize (number)."
     }
   ],
-  "new_operations": [
-    {
-      "operation": "GET search.maven.org /solrsearch/select",
-      "sample_count": 1,
-      "first_seen": "2026-12-17T21:38:02.377Z"
-    }
-  ]
+  "new_operations": []
 }
