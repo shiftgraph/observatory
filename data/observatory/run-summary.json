@@ -1,30 +1,15 @@
 {
   "schema_version": "shiftgraph.observatory.run.v1",
-  "started_at": "2026-12-18T17:04:46.779Z",
+  "started_at": "2026-12-18T21:25:37.643Z",
   "total": 176,
-  "ok": 174,
-  "failed": 2,
-  "body_captured": 171,
+  "ok": 176,
+  "failed": 0,
+  "body_captured": 173,
   "by_status": {
-    "200": 173,
-    "403": 1,
-    "503": 1,
-    "ERR": 1
+    "200": 175,
+    "403": 1
   },
-  "failures": [
-    {
-      "id": "maven-search-guava",
-      "url": "https://search.maven.org/solrsearch/select?q=g:com.google.guava&rows=3&wt=json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "nhtsa-manufacturers",
-      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getallmanufacturers?format=json&page=1",
-      "status": 503,
-      "note": null
-    }
-  ],
+  "failures": [],
   "shapeless": [
     {
       "id": "status-datadog",
@@ -42,6 +27,6 @@
       "reason": "too-large (1008kb)"
     }
   ],
-  "finished_at": "2026-12-18T17:06:12.838Z",
-  "capture": "data/observatory/capture-2026-12-18T17-06-12-666Z.ndjson.gz"
+  "finished_at": "2026-12-18T21:26:54.603Z",
+  "capture": "data/observatory/capture-2026-12-18T21-26-54-429Z.ndjson.gz"
 }
