@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-18T11:47:07.431Z",
+  "generated_at": "2026-12-18T17:06:13.841Z",
   "watching": {
     "endpoints": 176,
     "providers": 108,
     "categories": 15
   },
-  "captures_retained": 488,
+  "captures_retained": 489,
   "record": {
     "since": "2026-07-27T17:58:12.147Z",
-    "sweeps": 481,
+    "sweeps": 482,
     "failed_runs": null,
     "failed_runs_measured": false,
     "failed_runs_recorded": 0,
     "failed_runs_note": "not measured: a scheduled run that fails before it writes a row leaves nothing in the history; the count is in the repository's GitHub Actions run list, which this record does not read",
-    "endpoints_reached": 84203,
-    "endpoints_profiled": 83388,
+    "endpoints_reached": 84377,
+    "endpoints_profiled": 83559,
     "drift_events": 47,
     "latest": {
-      "at": "2026-12-18T11:47:05.808Z",
-      "reached": 176,
-      "profiled": 173,
+      "at": "2026-12-18T17:06:12.838Z",
+      "reached": 174,
+      "profiled": 171,
       "unprofilable": 3
     },
     "publishable": true,

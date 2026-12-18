@@ -1,6 +1,6 @@
 {
   "schema_version": "shiftgraph.compare.v2",
-  "baseline_created_at": "2026-12-18T03:09:56.614Z",
+  "baseline_created_at": "2026-12-18T11:47:06.958Z",
   "drift_event_count": 0,
   "new_operation_count": 0,
   "drift_events": [],
