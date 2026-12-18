@@ -1,28 +1,8 @@
 {
   "schema_version": "shiftgraph.compare.v2",
-  "baseline_created_at": "2026-12-17T21:38:41.081Z",
-  "drift_event_count": 1,
+  "baseline_created_at": "2026-12-18T03:09:56.614Z",
+  "drift_event_count": 0,
   "new_operation_count": 0,
-  "drift_events": [
-    {
-      "id": "tr_039f52b59c58c700",
-      "operation_id": "op_5e5307274f69e87a",
-      "operation": "GET huggingface.co /api/models/bert-base-uncased",
-      "transition_type": "dominant_response_shape_changed",
-      "first_seen": "2026-12-18T03:09:40.789Z",
-      "last_known_before": "2026-12-17T21:38:25.691Z",
-      "severity": "low",
-      "confidence": 0.5,
-      "confidence_label": "medium",
-      "causal_language": "associated",
-      "degraded_reasons": [
-        "no deployment data supplied"
-      ],
-      "evidence_ids": [
-        "ev_ebe52d7bdd1fbb70"
-      ],
-      "explanation": "Dominant response shape for GET huggingface.co /api/models/bert-base-uncased changed since baseline. Diff: added $.safetensors.totalFileSize (number)."
-    }
-  ],
+  "drift_events": [],
   "new_operations": []
 }
