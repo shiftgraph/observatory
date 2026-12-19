@@ -1,19 +1,8 @@
 {
   "schema_version": "shiftgraph.compare.v2",
-  "baseline_created_at": "2026-12-18T17:06:13.546Z",
+  "baseline_created_at": "2026-12-18T21:26:55.338Z",
   "drift_event_count": 0,
-  "new_operation_count": 2,
+  "new_operation_count": 0,
   "drift_events": [],
-  "new_operations": [
-    {
-      "operation": "GET search.maven.org /solrsearch/select",
-      "sample_count": 1,
-      "first_seen": "2026-12-18T21:26:17.759Z"
-    },
-    {
-      "operation": "GET vpic.nhtsa.dot.gov /api/vehicles/getallmanufacturers",
-      "sample_count": 1,
-      "first_seen": "2026-12-18T21:26:27.138Z"
-    }
-  ]
+  "new_operations": []
 }
