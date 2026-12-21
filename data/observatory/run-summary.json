@@ -1,6 +1,6 @@
 {
   "schema_version": "shiftgraph.observatory.run.v1",
-  "started_at": "2026-12-20T20:54:26.808Z",
+  "started_at": "2026-12-21T03:03:28.740Z",
   "total": 176,
   "ok": 174,
   "failed": 2,
@@ -42,6 +42,6 @@
       "reason": "too-large (1008kb)"
     }
   ],
-  "finished_at": "2026-12-20T20:56:48.361Z",
-  "capture": "data/observatory/capture-2026-12-20T20-56-48-106Z.ndjson.gz"
+  "finished_at": "2026-12-21T03:04:53.680Z",
+  "capture": "data/observatory/capture-2026-12-21T03-04-53-399Z.ndjson.gz"
 }
