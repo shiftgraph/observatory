@@ -1,23 +1,16 @@
 {
   "schema_version": "shiftgraph.observatory.run.v1",
-  "started_at": "2026-12-21T23:54:58.917Z",
+  "started_at": "2026-12-22T04:49:37.508Z",
   "total": 176,
-  "ok": 174,
-  "failed": 2,
-  "body_captured": 170,
+  "ok": 175,
+  "failed": 1,
+  "body_captured": 171,
   "by_status": {
-    "200": 173,
+    "200": 174,
     "403": 1,
-    "500": 1,
-    "ERR": 1
+    "500": 1
   },
   "failures": [
-    {
-      "id": "maven-search-guava",
-      "url": "https://search.maven.org/solrsearch/select?q=g:com.google.guava&rows=3&wt=json",
-      "status": null,
-      "note": "timeout"
-    },
     {
       "id": "carbon-intensity",
       "url": "https://api.carbonintensity.org.uk/intensity",
@@ -47,6 +40,6 @@
       "reason": "too-large (1008kb)"
     }
   ],
-  "finished_at": "2026-12-21T23:56:26.714Z",
-  "capture": "data/observatory/capture-2026-12-21T23-56-26-441Z.ndjson.gz"
+  "finished_at": "2026-12-22T04:51:00.360Z",
+  "capture": "data/observatory/capture-2026-12-22T04-51-00-118Z.ndjson.gz"
 }
