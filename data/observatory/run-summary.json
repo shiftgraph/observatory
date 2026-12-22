@@ -1,10 +1,10 @@
 {
   "schema_version": "shiftgraph.observatory.run.v1",
-  "started_at": "2026-12-21T13:47:34.825Z",
+  "started_at": "2026-12-21T23:54:58.917Z",
   "total": 176,
   "ok": 174,
   "failed": 2,
-  "body_captured": 171,
+  "body_captured": 170,
   "by_status": {
     "200": 173,
     "403": 1,
@@ -32,6 +32,11 @@
       "reason": "non-2xx (403)"
     },
     {
+      "id": "status-gitpod",
+      "url": "https://www.gitpodstatus.com/api/v2/summary.json",
+      "reason": "non-json (text/html)"
+    },
+    {
       "id": "status-amplitude",
       "url": "https://status.amplitude.com/api/v2/summary.json",
       "reason": "non-json (text/html)"
@@ -42,6 +47,6 @@
       "reason": "too-large (1008kb)"
     }
   ],
-  "finished_at": "2026-12-21T13:49:11.490Z",
-  "capture": "data/observatory/capture-2026-12-21T13-49-11-211Z.ndjson.gz"
+  "finished_at": "2026-12-21T23:56:26.714Z",
+  "capture": "data/observatory/capture-2026-12-21T23-56-26-441Z.ndjson.gz"
 }
