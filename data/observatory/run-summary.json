@@ -1,75 +1,21 @@
 {
   "schema_version": "shiftgraph.observatory.run.v1",
-  "started_at": "2026-12-22T13:10:04.650Z",
+  "started_at": "2026-12-22T22:38:08.742Z",
   "total": 176,
-  "ok": 166,
-  "failed": 10,
-  "body_captured": 162,
+  "ok": 175,
+  "failed": 1,
+  "body_captured": 171,
   "by_status": {
-    "200": 165,
+    "200": 174,
     "403": 1,
-    "ERR": 10
+    "503": 1
   },
   "failures": [
     {
-      "id": "status-twilio",
-      "url": "https://status.twilio.com/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "status-sendgrid",
-      "url": "https://status.sendgrid.com/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "status-coinbase",
-      "url": "https://status.coinbase.com/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "status-atlassian",
-      "url": "https://status.atlassian.com/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "status-bitbucket",
-      "url": "https://bitbucket.status.atlassian.com/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "status-npm",
-      "url": "https://status.npmjs.org/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "status-mongodb",
-      "url": "https://status.mongodb.com/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "status-cloudinary",
-      "url": "https://status.cloudinary.com/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "status-snowflake",
-      "url": "https://status.snowflake.com/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "status-bugsnag",
-      "url": "https://status.bugsnag.com/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
+      "id": "nhtsa-manufacturers",
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/getallmanufacturers?format=json&page=1",
+      "status": 503,
+      "note": null
     }
   ],
   "shapeless": [
@@ -91,9 +37,9 @@
     {
       "id": "packagist-laravel-framework",
       "url": "https://repo.packagist.org/p2/laravel/framework.json",
-      "reason": "too-large (1008kb)"
+      "reason": "too-large (1009kb)"
     }
   ],
-  "finished_at": "2026-12-22T13:15:25.378Z",
-  "capture": "data/observatory/capture-2026-12-22T13-15-25-121Z.ndjson.gz"
+  "finished_at": "2026-12-22T22:39:50.997Z",
+  "capture": "data/observatory/capture-2026-12-22T22-39-50-713Z.ndjson.gz"
 }
