@@ -1,21 +1,75 @@
 {
   "schema_version": "shiftgraph.observatory.run.v1",
-  "started_at": "2026-12-22T04:49:37.508Z",
+  "started_at": "2026-12-22T13:10:04.650Z",
   "total": 176,
-  "ok": 175,
-  "failed": 1,
-  "body_captured": 171,
+  "ok": 166,
+  "failed": 10,
+  "body_captured": 162,
   "by_status": {
-    "200": 174,
+    "200": 165,
     "403": 1,
-    "500": 1
+    "ERR": 10
   },
   "failures": [
     {
-      "id": "carbon-intensity",
-      "url": "https://api.carbonintensity.org.uk/intensity",
-      "status": 500,
-      "note": null
+      "id": "status-twilio",
+      "url": "https://status.twilio.com/api/v2/summary.json",
+      "status": null,
+      "note": "timeout"
+    },
+    {
+      "id": "status-sendgrid",
+      "url": "https://status.sendgrid.com/api/v2/summary.json",
+      "status": null,
+      "note": "timeout"
+    },
+    {
+      "id": "status-coinbase",
+      "url": "https://status.coinbase.com/api/v2/summary.json",
+      "status": null,
+      "note": "timeout"
+    },
+    {
+      "id": "status-atlassian",
+      "url": "https://status.atlassian.com/api/v2/summary.json",
+      "status": null,
+      "note": "timeout"
+    },
+    {
+      "id": "status-bitbucket",
+      "url": "https://bitbucket.status.atlassian.com/api/v2/summary.json",
+      "status": null,
+      "note": "timeout"
+    },
+    {
+      "id": "status-npm",
+      "url": "https://status.npmjs.org/api/v2/summary.json",
+      "status": null,
+      "note": "timeout"
+    },
+    {
+      "id": "status-mongodb",
+      "url": "https://status.mongodb.com/api/v2/summary.json",
+      "status": null,
+      "note": "timeout"
+    },
+    {
+      "id": "status-cloudinary",
+      "url": "https://status.cloudinary.com/api/v2/summary.json",
+      "status": null,
+      "note": "timeout"
+    },
+    {
+      "id": "status-snowflake",
+      "url": "https://status.snowflake.com/api/v2/summary.json",
+      "status": null,
+      "note": "timeout"
+    },
+    {
+      "id": "status-bugsnag",
+      "url": "https://status.bugsnag.com/api/v2/summary.json",
+      "status": null,
+      "note": "timeout"
     }
   ],
   "shapeless": [
@@ -40,6 +94,6 @@
       "reason": "too-large (1008kb)"
     }
   ],
-  "finished_at": "2026-12-22T04:51:00.360Z",
-  "capture": "data/observatory/capture-2026-12-22T04-51-00-118Z.ndjson.gz"
+  "finished_at": "2026-12-22T13:15:25.378Z",
+  "capture": "data/observatory/capture-2026-12-22T13-15-25-121Z.ndjson.gz"
 }
