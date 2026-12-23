@@ -1,35 +1,15 @@
 {
   "schema_version": "shiftgraph.observatory.run.v1",
-  "started_at": "2026-12-23T12:52:50.109Z",
+  "started_at": "2026-12-23T22:24:45.512Z",
   "total": 176,
-  "ok": 173,
-  "failed": 3,
-  "body_captured": 162,
+  "ok": 176,
+  "failed": 0,
+  "body_captured": 172,
   "by_status": {
-    "200": 165,
-    "403": 8,
-    "ERR": 3
+    "200": 175,
+    "403": 1
   },
-  "failures": [
-    {
-      "id": "status-github",
-      "url": "https://www.githubstatus.com/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "status-mixpanel",
-      "url": "https://status.mixpanel.com/api/v2/summary.json",
-      "status": null,
-      "note": "timeout"
-    },
-    {
-      "id": "ipapi-json",
-      "url": "http://ip-api.com/json",
-      "status": null,
-      "note": "UND_ERR_CONNECT_TIMEOUT"
-    }
-  ],
+  "failures": [],
   "shapeless": [
     {
       "id": "status-datadog",
@@ -50,43 +30,8 @@
       "id": "packagist-laravel-framework",
       "url": "https://repo.packagist.org/p2/laravel/framework.json",
       "reason": "too-large (1009kb)"
-    },
-    {
-      "id": "github-org",
-      "url": "https://api.github.com/orgs/github",
-      "reason": "non-2xx (403)"
-    },
-    {
-      "id": "github-user",
-      "url": "https://api.github.com/users/torvalds",
-      "reason": "non-2xx (403)"
-    },
-    {
-      "id": "github-meta",
-      "url": "https://api.github.com/meta",
-      "reason": "non-2xx (403)"
-    },
-    {
-      "id": "github-gitignore-templates",
-      "url": "https://api.github.com/gitignore/templates",
-      "reason": "non-2xx (403)"
-    },
-    {
-      "id": "github-licenses",
-      "url": "https://api.github.com/licenses",
-      "reason": "non-2xx (403)"
-    },
-    {
-      "id": "github-license-mit",
-      "url": "https://api.github.com/licenses/mit",
-      "reason": "non-2xx (403)"
-    },
-    {
-      "id": "github-versions",
-      "url": "https://api.github.com/versions",
-      "reason": "non-2xx (403)"
     }
   ],
-  "finished_at": "2026-12-23T12:55:48.906Z",
-  "capture": "data/observatory/capture-2026-12-23T12-55-48-645Z.ndjson.gz"
+  "finished_at": "2026-12-23T22:25:52.867Z",
+  "capture": "data/observatory/capture-2026-12-23T22-25-52-591Z.ndjson.gz"
 }
