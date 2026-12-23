@@ -1,21 +1,33 @@
 {
   "schema_version": "shiftgraph.observatory.run.v1",
-  "started_at": "2026-12-23T03:58:58.284Z",
+  "started_at": "2026-12-23T12:52:50.109Z",
   "total": 176,
-  "ok": 175,
-  "failed": 1,
-  "body_captured": 171,
+  "ok": 173,
+  "failed": 3,
+  "body_captured": 162,
   "by_status": {
-    "200": 174,
-    "403": 1,
-    "ERR": 1
+    "200": 165,
+    "403": 8,
+    "ERR": 3
   },
   "failures": [
     {
-      "id": "maven-search-guava",
-      "url": "https://search.maven.org/solrsearch/select?q=g:com.google.guava&rows=3&wt=json",
+      "id": "status-github",
+      "url": "https://www.githubstatus.com/api/v2/summary.json",
       "status": null,
       "note": "timeout"
+    },
+    {
+      "id": "status-mixpanel",
+      "url": "https://status.mixpanel.com/api/v2/summary.json",
+      "status": null,
+      "note": "timeout"
+    },
+    {
+      "id": "ipapi-json",
+      "url": "http://ip-api.com/json",
+      "status": null,
+      "note": "UND_ERR_CONNECT_TIMEOUT"
     }
   ],
   "shapeless": [
@@ -38,8 +50,43 @@
       "id": "packagist-laravel-framework",
       "url": "https://repo.packagist.org/p2/laravel/framework.json",
       "reason": "too-large (1009kb)"
+    },
+    {
+      "id": "github-org",
+      "url": "https://api.github.com/orgs/github",
+      "reason": "non-2xx (403)"
+    },
+    {
+      "id": "github-user",
+      "url": "https://api.github.com/users/torvalds",
+      "reason": "non-2xx (403)"
+    },
+    {
+      "id": "github-meta",
+      "url": "https://api.github.com/meta",
+      "reason": "non-2xx (403)"
+    },
+    {
+      "id": "github-gitignore-templates",
+      "url": "https://api.github.com/gitignore/templates",
+      "reason": "non-2xx (403)"
+    },
+    {
+      "id": "github-licenses",
+      "url": "https://api.github.com/licenses",
+      "reason": "non-2xx (403)"
+    },
+    {
+      "id": "github-license-mit",
+      "url": "https://api.github.com/licenses/mit",
+      "reason": "non-2xx (403)"
+    },
+    {
+      "id": "github-versions",
+      "url": "https://api.github.com/versions",
+      "reason": "non-2xx (403)"
     }
   ],
-  "finished_at": "2026-12-23T04:00:31.309Z",
-  "capture": "data/observatory/capture-2026-12-23T04-00-31-068Z.ndjson.gz"
+  "finished_at": "2026-12-23T12:55:48.906Z",
+  "capture": "data/observatory/capture-2026-12-23T12-55-48-645Z.ndjson.gz"
 }
