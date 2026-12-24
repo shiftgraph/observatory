@@ -1,23 +1,15 @@
 {
   "schema_version": "shiftgraph.observatory.run.v1",
-  "started_at": "2026-12-24T12:56:48.526Z",
+  "started_at": "2026-12-24T22:19:55.450Z",
   "total": 176,
-  "ok": 175,
-  "failed": 1,
-  "body_captured": 171,
+  "ok": 176,
+  "failed": 0,
+  "body_captured": 172,
   "by_status": {
-    "200": 174,
-    "403": 1,
-    "ERR": 1
+    "200": 175,
+    "403": 1
   },
-  "failures": [
-    {
-      "id": "maven-search-guava",
-      "url": "https://search.maven.org/solrsearch/select?q=g:com.google.guava&rows=3&wt=json",
-      "status": null,
-      "note": "timeout"
-    }
-  ],
+  "failures": [],
   "shapeless": [
     {
       "id": "status-datadog",
@@ -40,6 +32,6 @@
       "reason": "too-large (1009kb)"
     }
   ],
-  "finished_at": "2026-12-24T12:58:32.087Z",
-  "capture": "data/observatory/capture-2026-12-24T12-58-31-908Z.ndjson.gz"
+  "finished_at": "2026-12-24T22:22:10.595Z",
+  "capture": "data/observatory/capture-2026-12-24T22-22-10-352Z.ndjson.gz"
 }
