@@ -1,28 +1,14 @@
 {
   "schema_version": "shiftgraph.compare.v2",
-  "baseline_created_at": "2026-12-28T15:06:20.771Z",
-  "drift_event_count": 1,
-  "new_operation_count": 0,
-  "drift_events": [
+  "baseline_created_at": "2026-12-29T01:23:20.737Z",
+  "drift_event_count": 0,
+  "new_operation_count": 1,
+  "drift_events": [],
+  "new_operations": [
     {
-      "id": "tr_176891341e762611",
-      "operation_id": "op_7f88daf0306b7eb8",
-      "operation": "GET www.wikidata.org /w/api.php",
-      "transition_type": "dominant_response_shape_changed",
-      "first_seen": "2026-12-29T01:22:53.869Z",
-      "last_known_before": "2026-12-28T15:05:53.144Z",
-      "severity": "low",
-      "confidence": 0.5,
-      "confidence_label": "medium",
-      "causal_language": "associated",
-      "degraded_reasons": [
-        "no deployment data supplied"
-      ],
-      "evidence_ids": [
-        "ev_066e3a0803c52c56"
-      ],
-      "explanation": "Dominant response shape for GET www.wikidata.org /w/api.php changed since baseline. Diff: added $.entities.Q42.labels.af (object); added $.entities.Q42.labels.de (object)."
+      "operation": "GET search.maven.org /solrsearch/select",
+      "sample_count": 1,
+      "first_seen": "2026-12-29T14:13:09.332Z"
     }
-  ],
-  "new_operations": []
+  ]
 }
