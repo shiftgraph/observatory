@@ -1,34 +1,8 @@
 {
   "schema_version": "shiftgraph.compare.v2",
-  "baseline_created_at": "2027-01-01T04:36:50.988Z",
-  "drift_event_count": 1,
-  "new_operation_count": 1,
-  "drift_events": [
-    {
-      "id": "tr_a9f3264890035a6c",
-      "operation_id": "op_bb12336a60f3c39c",
-      "operation": "GET api.gbif.org /v1/occurrence/search",
-      "transition_type": "dominant_response_shape_changed",
-      "first_seen": "2027-01-01T14:10:31.102Z",
-      "last_known_before": "2027-01-01T04:36:36.850Z",
-      "severity": "low",
-      "confidence": 0.5,
-      "confidence_label": "medium",
-      "causal_language": "associated",
-      "degraded_reasons": [
-        "no deployment data supplied"
-      ],
-      "evidence_ids": [
-        "ev_f03df98a1262da91"
-      ],
-      "explanation": "Dominant response shape for GET api.gbif.org /v1/occurrence/search changed since baseline. Diff: added $.results[].associatedReferences (string); added $.results[].coordinatePrecision (number); added $.results[].county (string); added $.results[].datasetName (string); added $.results[].eventID (string); added $.results[].individualCount (number); added $.results[].stateProvince (string); added $.results[].vernacularName (string)."
-    }
-  ],
-  "new_operations": [
-    {
-      "operation": "GET ip-api.com /json",
-      "sample_count": 1,
-      "first_seen": "2027-01-01T14:10:01.537Z"
-    }
-  ]
+  "baseline_created_at": "2027-01-01T14:10:47.275Z",
+  "drift_event_count": 0,
+  "new_operation_count": 0,
+  "drift_events": [],
+  "new_operations": []
 }
