@@ -1,23 +1,15 @@
 {
   "schema_version": "shiftgraph.observatory.run.v1",
-  "started_at": "2027-01-01T04:35:41.101Z",
+  "started_at": "2027-01-01T14:09:26.860Z",
   "total": 176,
-  "ok": 175,
-  "failed": 1,
-  "body_captured": 171,
+  "ok": 176,
+  "failed": 0,
+  "body_captured": 172,
   "by_status": {
-    "200": 174,
-    "403": 1,
-    "ERR": 1
+    "200": 175,
+    "403": 1
   },
-  "failures": [
-    {
-      "id": "ipapi-json",
-      "url": "http://ip-api.com/json",
-      "status": null,
-      "note": "UND_ERR_CONNECT_TIMEOUT"
-    }
-  ],
+  "failures": [],
   "shapeless": [
     {
       "id": "status-datadog",
@@ -40,6 +32,6 @@
       "reason": "too-large (1010kb)"
     }
   ],
-  "finished_at": "2027-01-01T04:36:50.113Z",
-  "capture": "data/observatory/capture-2027-01-01T04-36-49-829Z.ndjson.gz"
+  "finished_at": "2027-01-01T14:10:46.543Z",
+  "capture": "data/observatory/capture-2027-01-01T14-10-46-365Z.ndjson.gz"
 }
