@@ -534,3 +534,4 @@
 {"at":"2027-01-01T14:10:46.543Z","endpoints":176,"ok":176,"failed":0,"shaped":172,"shapeless":4,"registry_fingerprint":"176:eb74bc6016fd","drift_events":1,"new_ops":1,"drift":[{"op":"GET api.gbif.org /v1/occurrence/search","type":"dominant_response_shape_changed","severity":"low"}]}
 {"at":"2027-01-01T23:01:26.165Z","endpoints":176,"ok":176,"failed":0,"shaped":172,"shapeless":4,"registry_fingerprint":"176:eb74bc6016fd","drift_events":0,"new_ops":0,"drift":[]}
 {"at":"2027-01-02T04:01:34.467Z","endpoints":176,"ok":176,"failed":0,"shaped":172,"shapeless":4,"registry_fingerprint":"176:eb74bc6016fd","drift_events":0,"new_ops":0,"drift":[]}
+{"at":"2027-01-02T12:49:07.146Z","endpoints":176,"ok":175,"failed":1,"shaped":171,"shapeless":4,"registry_fingerprint":"176:eb74bc6016fd","drift_events":0,"new_ops":0,"drift":[]}
